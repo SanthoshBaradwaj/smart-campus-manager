@@ -1,0 +1,5 @@
+Firebase Setup Instructions:
+1. Go to https://console.firebase.google.com and create a new project.
+2. In your project, select "Realtime Database" and create a new database in test mode.
+3. Obtain your Firebase configuration (apiKey, authDomain, databaseURL, projectId, storageBucket, messagingSenderId, appId).
+4. Replace the placeholder values in Frontend/js/feedback.js and Frontend/js/dashboard.js with your config.

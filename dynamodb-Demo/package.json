@@ -1,0 +1,16 @@
+{
+  "name": "dynamodb-demo",
+  "version": "1.0.0",
+  "description": "A demo for AWS DynamoDB integration for session management",
+  "main": "dynamodbDemo.js",
+  "scripts": {
+    "start": "node dynamodbDemo.js"
+  },
+  "author": "Santhosh Baradwaj",
+  "license": "ISC",
+  "dependencies": {
+    "aws-sdk": "^2.1692.0",
+    "dotenv": "^16.4.7"
+  },
+  "keywords": []
+}
